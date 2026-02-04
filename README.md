@@ -6,15 +6,15 @@ Data set used: I chose to create a mock data set using Ai to emulate the dataset
 
 This app containing dashboards to support analysis made by customers/stakeholders to take beetter decisions from organized data and charts.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/3iiCzcujMK0)
 
 # Data Analysis Results
 
 Quesiton #1 : What is the model with more complaints? Or the top 5 problematic models that need attenetion?
-R= 
+R= Galaxy ZFlip4. Software is the most problematic issue.
 
 Question #2 : What is the most common problems in those models?
-R=
+R= Z Flip4 most common problems are Software, Audio, Camera.
 
 # Development Environment
 

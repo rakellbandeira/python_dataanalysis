@@ -5,11 +5,7 @@ import config
 
 
 def create_bar_chart(data_series, title="", x_label="", y_label="", orientation='v'):
-    """
-    Interactive Plotly bar chart.
-    Returns:
-        plotly.graph_objects.Figure
-    """
+
     # Sort by values descending
     data_series = data_series.sort_values(ascending=False)
     
